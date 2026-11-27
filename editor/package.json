@@ -1,0 +1,28 @@
+{
+  "name": "blyx-slot-conflict-count",
+  "displayName": "Slot Conflict Count for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Count half-open reservations overlapping a proposed half-open time slot. Ignore empty reservations.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/slot_conflict_count.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-slot-conflict-count.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

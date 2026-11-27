@@ -1,0 +1,12 @@
+{
+  "slot_conflict_count": {
+    "prefix": "slot_conflict_count",
+    "body": "slot_conflict_count(${1:starts}, ${2:ends}, ${3:start}, ${4:finish})",
+    "description": "Slot Conflict Count \u00b7 Count half-open reservations overlapping a proposed half-open time slot. Ignore empty reservations."
+  },
+  "Import slot_conflict_count": {
+    "prefix": "use_slot_conflict_count",
+    "body": "use vendor::slot_conflict_count::slot_conflict_count;",
+    "description": "Import the installed Slot Conflict Count module"
+  }
+}
