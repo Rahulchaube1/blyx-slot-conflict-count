@@ -6,6 +6,9 @@ Count half-open reservations overlapping a proposed half-open time slot. Ignore 
 
 Calendar, time and scheduling · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-slot-conflict-count](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-slot-conflict-count.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-slot-conflict-count)
+
 ## Function
 
 ```blyx
